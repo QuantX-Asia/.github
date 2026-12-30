@@ -20,7 +20,7 @@
 
 | 项目 / 入口 | 说明 | 链接 |
 | --- | --- | --- |
-| **QuantX Bridge (QB)** | 外部 Python 与 AI（Cursor / Claude Code / Codex）直连大 QMT 桌面桥接客户端：只加一行 `import quantx_bigqmt.auto`，零进程注入，支持断线补发回报与 1.78s 扫沪深 300 1m K 线 | [GitHub 仓库](https://github.com/QuantX-Asia/quantx-bridge) · [官网产品页（注册领 7 天测试码）](https://quantx.asia/products/quantx-bridge/) |
+| **QuantX Bridge (QB)** | **免费使用**：外部 Python 与 AI（Cursor / Claude Code / Codex）直连大 QMT 桌面桥接客户端，只加一行 `import quantx_bigqmt.auto`，零进程注入，支持断线补发回报与 1.78s 扫沪深 300 1m K 线 | [GitHub 仓库](https://github.com/QuantX-Asia/quantx-bridge) · [官网免费下载与领授权码](https://quantx.asia/products/quantx-bridge/) |
 | **A-Share Quant Toolkit** | **MIT 完全免费开源**：QMT 内置 Python 3.12 实测避坑、PTrade 禁用模块静态体检脚本、三平台选型与 AI 写量化策略规范 | [GitHub 仓库](https://github.com/QuantX-Asia/a-share-quant-toolkit) · [550+ 篇在线文档](https://quantx.asia/docs/) |
 | **QMT 内置 Python 文档** | 覆盖官方全量接口分类、参数说明、可运行示例与一键「复制给 AI」纯文本 Markdown | [quantx.asia/docs/qmt/builtin-python/](https://quantx.asia/docs/qmt/builtin-python/) |
 | **QuantX Bridge (QB) 文档** | 外部 Python 接入、`xtdata` / `XtQuantTrader` 适配清单、完整实例与高频排障 | [quantx.asia/docs/qb/](https://quantx.asia/docs/qb/) |
